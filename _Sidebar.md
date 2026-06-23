@@ -20,4 +20,6 @@
   - [[01-1_変更履歴取得API|04_API設計-01-1_変更履歴取得API]]
 - 05_DB設計
   - [[changelogs|05_DB設計-changelogs]]
+  - [[qualification_statuses|05_DB設計-qualification_statuses]]
+  - [[qualifications|05_DB設計-qualifications]]
 - [[HOME|HOME]]
