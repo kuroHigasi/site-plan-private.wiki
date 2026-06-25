@@ -24,8 +24,10 @@
 - 04_API設計
   - [[00_共通仕様|04_API設計-00_共通仕様]]
   - [[01-1_変更履歴取得API|04_API設計-01-1_変更履歴取得API]]
+  - [[01-2_スキルカテゴリ一覧取得API|04_API設計-01-2_スキルカテゴリ一覧取得API]]
 - 05_DB設計
   - [[changelogs|05_DB設計-changelogs]]
   - [[qualification_statuses|05_DB設計-qualification_statuses]]
   - [[qualifications|05_DB設計-qualifications]]
+  - [[skill_categories|05_DB設計-skill_categories]]
 - [[HOME|HOME]]
